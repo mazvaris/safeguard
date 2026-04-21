@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(unzip -o md-to-react-form.skill -d md-to-react-form-extracted)"
+    ]
+  }
+}
